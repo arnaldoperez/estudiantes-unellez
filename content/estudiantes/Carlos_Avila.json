@@ -1,0 +1,45 @@
+
+{
+    "name":"Carlos Avila",
+    "aboutMe":"Soy carlos, un estudiante apasionado de la Ingeniería en Informática. Actualmente me encuentro cursando 7mo semestre en la UNELLEZ. Mi interés por la tecnología y la resolución de problemas me ha llevado a explorar diversas áreas dentro de la informática, incluyendo desrrollo web, creacion de aplicaciones moviles.",
+    "softSkills":[
+        "Liderazgo",
+        "Participativo",
+        "Humilde",
+        "Responsabilidad"
+    ],
+    "techSkills":[
+        "c++",
+        "Javascript",
+        "HTML/CSS",
+        "mysql",
+        "PowerBi"
+    ],
+    "experience":[
+        {
+            "organization":"CORPORACION EL CAMPESINO",
+            "role":"Analista de ventas",
+            "since":2022,
+            "description":"Seguimiento de ventas en general"
+        },
+          {
+            "organization":"AGROPECUARIA RANCHO 13",
+            "role":"Coord de gestion",
+            "since":2023,
+            "description":"coordinador general de almacen y oficina"
+        }
+    ],
+    "projects":[
+        {
+            "title":"TSU administracion INCES",
+            "rol":"TSU",
+            "description":"cursado programa nacional de aprendizaje en administracion del INCES"
+        }
+    ],
+    "contact":[
+        {"name":"Github",
+        "url":"https://github.com/despacyka",
+        "icon":"mdiGithub"
+        }
+    ]
+}
