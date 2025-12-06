@@ -1,0 +1,34 @@
+
+{
+    "name":"Yohan Graterol",
+    "aboutMe":"Soy  Yohan, un estudiante apasionado de la Ingeniería en Informática. Actualmente me encuentro cursando 6to semestre en la Universidad Nacional Experimental de los Llanos Occidentales Ezequiel Zamora. Mi interés por la tecnología y la resolución de problemas me ha llevado a explorar diversas áreas dentro de la informática, incluyendo desarrollo web.",
+    "softSkills":[
+        "Comunicación",
+        "Adaptabilidad",
+        "Responsabilidad"
+    ],
+    "techSkills":[
+        "C++",
+    ],
+    "experience":[
+        {
+            "organization":"Micelis",
+            "role":"Caletero",
+            "since":2024,
+            "description":"Carga y descarga de mercancia"
+        }
+    ],
+    "projects":[
+        {
+            "title":"Ing en Informática - Municipio Bolívar",
+            "rol":"Estudiante",
+            "description":"Como profesor y habitante de la ciudad de Barinitas impulse la oferta de la carrera de Ingeniería en informática en la extension del Municipio Bolívar, para los jovenes de esta localidad."
+        }
+    ],
+    "contact":[
+        {"name":"Github",
+        "url":"https://github.com/YohanGQ-cmd,
+        "icon":"mdiGithub"
+        }
+    ]
+}
