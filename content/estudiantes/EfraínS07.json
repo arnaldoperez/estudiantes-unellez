@@ -1,0 +1,28 @@
+
+{
+    "name":"Efrain Sanchez",
+    "aboutMe":"Soy Efrain, un estudiante apasionado de la Ingeniería en Informática. Actualmente me encuentro cursando 7mo semestre en la UNELLEZ. Mi interés por la tecnología y la resolución de problemas me ha llevado a explorar diversas áreas dentro de la informática, incluyendo desarrollo web.",
+    "softSkills":[
+        "Liderazgo",
+        "Comunicación",
+        "Adaptabilidad",
+        "Responsabilidad"
+    ],
+    "techSkills":[
+        "C++",
+    ],
+    "experience":[
+        {
+            "organization":"UNELLEZ",
+            "role":"estudiante",
+            "since":2022,
+            "description":"Estudiante de Ingeniería en Informática"
+        }
+    ],
+    "contact":[
+        {"name":"Github",
+        "url":"https://github.com/EfrainS07",
+        "icon":"mdiGithub"
+        }
+    ]
+}
